@@ -1,10 +1,9 @@
 <div>
    <H1>Hey, welcome!🥰</H1>
-<H4>I'm Lucas, 24 years old and a Full Stack Engineer  👇</H4>
+<H4>I'm Lucas, 25 years old and a Full Stack Engineer  👇</H4>
    <p align="left">
       <ul>
       <li>Mid-Level Full Stack Engineer 🤓</li>
-      <li>Technology lover 💻 </li>
       <li>approve my PR bro</li>
       </ul>
    </p>
@@ -19,7 +18,7 @@
 
 
 <div>
-   <H2>🛠️ Technology|Tools:</H2>
+   <H2>🛠️ Tools:</H2>
 </div>
 
 ![My Skills](https://go-skill-icons.vercel.app/api/icons?i=python,javascript,ruby,nextjs,react,mongodb,postgres&titles=true)
