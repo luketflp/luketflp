@@ -34,7 +34,7 @@ jobs:
       BASE: "border_radius=8&card_width=420"
       LIGHT: "bg_color=FFFFFF&title_color=0F172A&text_color=020817&icon_color=64748B&border_color=E2E8F0"
       DARK: "bg_color=020817&title_color=F8FAFC&text_color=F8FAFC&icon_color=94A3B8&border_color=1E293B"
-      STATS: "username=luketflp&show_icons=true&hide_rank=true&hide=stars,issues&show=contributions,prs_merged&custom_title=Activity"
+      STATS: "username=luketflp&show_icons=true&hide_rank=true&hide=stars,issues,contribs&show=contributions,prs_merged&custom_title=Activity"
       LANGS: "username=luketflp&layout=compact&langs_count=6&size_weight=0.5&count_weight=0.5&exclude_repo=github-slideshow,github-upload,flask-mongoengine,neetcode-submissions,luketflp&custom_title=Languages"
     steps:
       - name: Contribution snake
